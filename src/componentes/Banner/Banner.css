@@ -1,0 +1,17 @@
+.banner {
+    background-color: #6278f7;
+    text-align: center;
+
+}
+
+.banner img {
+    max-width: 100%;
+}
+
+.titulo {
+    background-color: #6278f7;
+    text-align: center;
+    max-width: 100%;
+    padding: 0.1%;
+    margin: 10px 0;
+}
